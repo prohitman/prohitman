@@ -2,43 +2,45 @@ Hi there! ![](https://user-images.githubusercontent.com/18350557/176309783-07859
 My name is **Amine Lahnin**  
 ======================================
 
-**`Digital Craftsman • Java Developer • Modding Enthusiast`**
+**`Full Stack Developer • Java Modding Enthusiast `**
 
-- 🌍 Based in Morocco | 🎓 Currently on exchange at the University of Helsinki  
-- ☕ Java developer since 2019
-- 🧠 Learning Full Stack Web Development 
-- 💼 I develop custom Minecraft mods — open to commissions for gameplay systems, entities, and mechanics  
+- 🌍 Based in Morocco | 🎓 Computer Science student at Al Akhawayn University  
+- 💻 Full stack web developer specializing in React, Node.js, Express, and PostgreSQL/MongoDB
+- ☕ Java developer since 2019 with expertise in complex systems and API integration
+- 🧠 Completed Full Stack Open (University of Helsinki) — building scalable web applications  
+- 💼 Freelance software engineer — open to commissions and collaborations  
 - ✉️ Reach me at [lahnamin@gmail.com](mailto:lahnamin@gmail.com)  
-- 🎮 Minecraft fanatic & systems tinkerer  
 
 ---
 
 ### 👋 About Me
 
-I'm Amine, a software developer and computer science student at Al Akhawayn University, currently on exchange at the University of Helsinki. My journey into programming began in 2019 through Minecraft modding — I was hooked by the ability to turn ideas into gameplay.
+I'm Amine, a software developer and computer science student at Al Akhawayn University. My programming journey has taken me from building complex Java-based systems to modern full stack web development.
 
-Since then, I've built a wide range of Java-based Minecraft mods, from immersive world-generation systems to AI-driven mobs and audio-reactive gameplay using OpenAL. What started as a hobby evolved into freelance commissions for YouTubers and organizations, where I've designed complex mechanics, rendering systems, and gameplay frameworks.
+I specialize in building full stack web applications using React, Node.js/Express, Django, and databases like PostgreSQL and MongoDB. I'm passionate about clean code, RESTful API design, and comprehensive testing practices using Jest and Cypress.
 
-While I've grown a lot through hands-on modding and formal study, I'm always learning — whether it's new CS concepts, optimization techniques, or better ways to build modular, scalable systems for Minecraft. I'm especially excited by opportunities that challenge me to push deeper into systems design, AI behavior, and creative problem-solving in code.
+My freelance work has taught me to translate client needs into technical solutions, manage project lifecycles, and deliver maintainable, scalable software. Whether it's building a full stack web app or architecting complex systems in Java, I approach every project with a focus on quality, modularity, and user experience.
+
+I'm currently seeking internship opportunities where I can contribute to impactful projects while continuing to grow as a software engineer.
 
 ---
 
 ### 🧰 Languages and Tools
 
 <p align="left">
-  <img alt="Java" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg"/>
-  <img alt="Python" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" />
-  <img alt="C" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-line.svg" />
-  <img alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img alt="Gradle" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" />
-  <img alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-  <img alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
   <img alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
+  <img alt="Python" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" />
+  <img alt="Java" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg"/>
   <img alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
   <img alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
   <img alt="ExpressJS" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" />
-  <img alt="MongoDB" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" />
   <img alt="PostgreSQL" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" />
+  <img alt="MongoDB" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" />
+  <img alt="Django" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" />
+  <img alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  <img alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
+  <img alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
+  <img alt="C" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-line.svg" />
   <img alt="IntelliJ" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" />
   <img alt="VSCode" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
 </p>
@@ -47,14 +49,14 @@ While I've grown a lot through hands-on modding and formal study, I'm always lea
 
 ### 🔍 Featured Projects
 
-#### 🎭 FriendsMod
-> A psychological horror Minecraft mod using OpenAL-powered voice integration. Mimic mobs replicate player speech with unsettling distortions in both appearance and audio.
+#### 🌐 Full Stack Web Applications
+> Built multiple production-ready web applications using React, Node.js/Express, and PostgreSQL/MongoDB. Implemented RESTful APIs, JWT authentication, comprehensive testing with Jest/Cypress, and responsive UI design.
 
-#### 🧠 UnsortedCannibals / BlastFromThePast / NewWorldMod
-> Designed complex AI behavior trees, interaction logic, and world generation for thematic mods including prehistoric ecosystems, dynamic tribes, and survival mechanics.
+#### 🦴 PaleoDraw
+> Cross-platform desktop application built with Electron.js and React for digital paleontological reconstruction. Features offline-capable architecture with native file system integration and SVG manipulation.
 
-#### 🌾 One Farm Mod
-> Engineered a redstone-activated mob farming block with rendering and drop simulation, using block entities and entity state tracking for modded + vanilla mobs.
+#### 🎮 Custom Software Solutions (Java)
+> Freelance projects including complex AI systems, 3D rendering engines (OpenGL/Blaze3D), API integrations (Vosk, OpenAL), and procedural generation algorithms. Demonstrates expertise in OOP, design patterns, and scalable architecture.
 
 ---
 
