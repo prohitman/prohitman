@@ -6,7 +6,7 @@
 - 🎓 Finishing a B.S. in Computer Science at Al Akhawayn University, with an exchange semester at the University of Helsinki
 - 💼 Java developer at Streavent Studios, building multiplayer Minecraft mods for video productions
 - 🔎 Previously a software engineering intern at Trevo, a Moroccan booking platform
-- ✉️ [lahnamin@gmail.com](mailto:lahnamin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/amine-lahnin)
+- ✉️ [aminelahnin21@gmail.com](mailto:aminelahnin21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/amine-lahnin)
 
 I have been writing Java since 2019, starting with Minecraft mods and moving on to physics, networking, rendering and AI for games. I also build full-stack and desktop applications with React, Node.js, FastAPI and Electron.
 
