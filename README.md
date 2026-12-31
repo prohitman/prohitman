@@ -4,27 +4,11 @@
 
 - 🌍 Based in Morocco
 - 🎓 B.S. in Computer Science from Al Akhawayn University (2026), with an exchange semester at the University of Helsinki
-- 💼 Java developer at [Streavent Studios](https://streaventstudios.com), building custom multiplayer Minecraft mods for YouTube creators
+- 💼 Java developer at [Streavent Studios](https://streaventstudios.com), which makes custom Minecraft mods for YouTube creators. I work on multiplayer gameplay, physics, networking and animation
 - 🔎 Previously a software engineering intern at Trevo, a Moroccan booking platform, where I worked on its listing ranking engine
 - ✉️ [aminelahnin21@gmail.com](mailto:aminelahnin21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/amine-lahnin)
 
 I have been writing Java since 2019, starting with Minecraft mods and moving on to physics, networking, rendering and AI for games. I also build full-stack and desktop applications with React, Node.js, FastAPI and Electron.
-
----
-
-## Experience
-
-### Software Developer (Java), [Streavent Studios](https://streaventstudios.com)
-*August 2026 – present · Remote*
-
-Streavent Studios builds custom Minecraft mods for video creators. A creator brings an idea, and a team of programmers, artists and testers turns it into a playable experience.
-
-- Develop multiplayer gameplay in Java 17 and Minecraft Forge, from written brief to release
-- Work on physics, client-server networking, character AI, animation, cutscenes and interfaces
-- Improve performance and test with automated in-game and multiplayer checks
-- Work with project managers, QA, artists and other developers, often on several projects at once
-
-Client work is confidential, so the projects below are my own or earlier work.
 
 ---
 
