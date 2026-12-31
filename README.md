@@ -2,10 +2,11 @@
 
 **Software developer working in Java, TypeScript and Python: game systems, full-stack apps and desktop tools**
 
-- 🌍 Morocco · ✉️ [aminelahnin21@gmail.com](mailto:aminelahnin21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/amine-lahnin)
-- 🎓 B.S. in Computer Science, Al Akhawayn University (2026) · Exchange semester at the University of Helsinki
-- 💼 Java developer at [Streavent Studios](https://streaventstudios.com), which makes custom Minecraft mods for YouTube creators. I work on multiplayer gameplay, physics, networking and animation
-- 🔎 Former software engineering intern at Trevo, a Moroccan booking platform, where I worked on its listing ranking engine
+- 🌍 Based in Morocco
+- 🎓 B.S. in Computer Science from Al Akhawayn University (2026), with an exchange semester at the University of Helsinki
+- 💼 Previously Java developer at [Streavent Studios](https://streaventstudios.com), which makes custom Minecraft mods for YouTube creators (multiplayer gameplay, physics, networking and animation)
+- 🔎 Previously a software engineering intern at Trevo, a Moroccan booking platform, where I worked on its listing ranking engine
+- ✉️ [aminelahnin21@gmail.com](mailto:aminelahnin21@gmail.com) · [LinkedIn](https://www.linkedin.com/in/amine-lahnin)
 
 ## Featured projects
 
